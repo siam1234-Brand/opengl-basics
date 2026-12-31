@@ -17,7 +17,7 @@ First drawings with points, lines and polygons
 
 Create a GLUT project in Code::Blocks on Windows, add one of the files, then build and run.
 
-The full project that came out of this practice is [Journey of a Student Life](https://github.com/siam1234-Brand/GRAPHICS-PROJECT.).
+The full project that came out of this practice is [Journey of a Student Life](https://github.com/siam1234-Brand/student-life-opengl).
 
 ---
 
